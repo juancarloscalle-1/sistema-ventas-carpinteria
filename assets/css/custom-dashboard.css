@@ -1,0 +1,37 @@
+.header {
+    background-image: url('<?php echo base_url(); ?>assets/img/fondolog.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Tarjetas */
+.card-stats {
+    border-radius: 15px;
+    background: #f6c23e; /* amarillo del login */
+    color: #1e1e2f;
+    transition: all 0.3s ease;
+}
+
+.card-stats:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Iconos */
+.icon-shape { color: #fff; background: #1e1e2f; }
+.icon-productos { background: #FF6B6B; }
+.icon-clientes { background: #1DD1A1; }
+.icon-usuarios { background: #2f2f4f; }
+
+/* Tipografía moderna */
+.card-stats h5, .card-stats .h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+/* Breadcrumb y títulos */
+.breadcrumb-links a, .h2 {
+    color: #1e1e2f;
+}

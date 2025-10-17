@@ -1,0 +1,16 @@
+
+  /* Existing styles */
+
+  @media print {
+    .header,
+    .btn {
+      display: none; /* Hides the header and buttons when printing */
+    }
+
+    .card {
+      margin: 0; /* Optional: Removes margin for the card when printing */
+      padding: 10px; /* Optional: Adjust padding if needed */
+    }
+
+    /* Additional print styles can be added here */
+  }
